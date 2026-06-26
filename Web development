@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NayePankh Foundation - Redesign Proposal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for clean professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Naye<span>Pankh</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#impact">Our Impact</a></li>
+                <li><a href="#certificates">Trust</a></li>
+                <li><a href="#join" class="btn-secondary">Join Us</a></li>
+            </ul>
+            <a href="#" class="btn-primary nav-donate">Donate Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Empowering Lives, <br>Creating <span>Smiles</span></h1>
+            <p>A prominent, student-led, government-registered NGO making a transparent impact at the grassroots level.</p>
+            <div class="hero-buttons">
+                <a href="#impact" class="btn-primary">View Our Work</a>
+                <a href="#join" class="btn-secondary-outline">Become a Volunteer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Counters Section -->
+    <section id="impact" class="counters-section">
+        <h2>Our Tangible Impact</h2>
+        <div class="counters-container">
+            <div class="counter-card">
+                <i class="fa-solid fa-face-smile icon"></i>
+                <div class="counter" data-target="10000">0</div>
+                <p>Smiles Brought</p>
+            </div>
+            <div class="counter-card">
+                <i class="fa-solid fa-users icon"></i>
+                <div class="counter" data-target="500">0</div>
+                <p>Active Volunteers</p>
+            </div>
+            <div class="counter-card">
+                <i class="fa-solid fa-city icon"></i>
+                <div class="counter" data-target="5">0</div>
+                <p>Cities Covered</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-section">
+        <h2>Transparency & Trust Architecture</h2>
+        <p class="section-sub">We are proud to be 102A & 80G government-registered tax-exempt organizations.</p>
+        <div class="grid-container">
+            <div class="cert-card" onclick="openModal('80G Registration Certificate')">
+                <i class="fa-solid fa-file-shield cert-icon"></i>
+                <h3>80G Certification</h3>
+                <p>Click to preview legal verification</p>
+            </div>
+            <div class="cert-card" onclick="openModal('12A Registration Certificate')">
+                <i class="fa-solid fa-file-contract cert-icon"></i>
+                <h3>12A Certification</h3>
+                <p>Click to preview legal verification</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Lightbox Modal -->
+    <div id="certModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle">Certificate Preview</h3>
+            <div class="placeholder-doc">
+                <i class="fa-solid fa-file-pdf"></i>
+                <p>Secure Document Viewer Active</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Volunteer Form Section -->
+    <section id="join" class="join-section">
+        <div class="form-container">
+            <h2>Join the Movement</h2>
+            <p>Apply to become an intern or volunteer and change lives with us.</p>
+            <form id="volunteerForm">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <select required>
+                    <option value="" disabled selected>Select Department</option>
+                    <option value="web-dev">Web Development</option>
+                    <option value="social-media">Social Media Management</option>
+                    <option value="on-field">On-Field Volunteering</option>
+                </select>
+                <button type="submit" class="btn-primary form-submit">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NayePankh Foundation Proposal Redesign. Created by Web Development Intern.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
